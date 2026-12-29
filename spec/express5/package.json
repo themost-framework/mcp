@@ -1,0 +1,16 @@
+{
+  "name": "themost-mcp-express5-test",
+  "private": true,
+  "description": "Tests the built package with express 5 and @themost/express 5",
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@themost/common": "^2.12.0",
+    "@themost/data": "^2.25.0",
+    "@themost/express": "^5.3.1",
+    "@themost/mcp": "file:../..",
+    "@themost/query": "^2.15.2",
+    "@themost/sqlite": "^3.26.3",
+    "@themost/xml": "^2.5.2",
+    "express": "^5.2.1"
+  }
+}
