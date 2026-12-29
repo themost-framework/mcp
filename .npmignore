@@ -1,0 +1,25 @@
+# github
+.github/
+
+# test
+node_modules
+spec
+jest.config.js
+
+# eslint
+eslint.config.mjs
+
+# ide
+.idea
+.vscode
+.theia
+.DS_Store
+
+# babel
+babel.config.js
+
+# rollup
+rollup.config.js
+
+# example files
+examples/
