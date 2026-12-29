@@ -1,6 +1,6 @@
 {
   "name": "@themost/mcp",
-  "version": "0.1.0",
+  "version": "2.1.0",
   "description": "@themost-framework remote MCP server middleware: exposes @themost/data models to AI agents through @themost/express",
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
